@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Potter spotter's guide</title>
+<meta name="claude:search" content="An interactive Easter egg guide to the Harry Potter TV series, episode by episode. Hidden details run scene by scene down a railway-track timeline, with filters, a hunt mode that hides the answers, and tick boxes to track what you have spotted. Deep purple and parchment look with a night viaduct and steam train. Also: checklist, companion, trivia, hidden references.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=IM+Fell+DW+Pica&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#34123f;--deep:#240a2d;--paper:#f6ecd6;--ink:#2a1230;--soft:#5e4562;--pale:#ecd9ee;--green:#0a7a55;--mint:#7fe3ba;--line:#6d4478}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--paper);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IM Fell DW Pica",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:#5b2350}
+header svg{display:block;width:100%;height:clamp(250px,47.8vw,560px)}
+header .w{padding-block:22px 24px}
+.top{background:var(--deep)}
+h1{font-size:clamp(34px,7vw,52px)}
+.top p{margin:10px 0 0;max-width:60ch;color:var(--pale)}
+.find{cursor:pointer}.find:focus-visible{outline:3px solid var(--mint)}
+.find .halo{opacity:0;transition:opacity .3s}.find.got .halo{opacity:1}
+#pic{color:var(--mint);font-weight:700}
+</style>
+<header>
+<svg viewBox="0 0 900 430" preserveAspectRatio="xMidYMid slice" role="group" aria-label="A steam train crossing a viaduct at night. A rat, an owl and a cat are hidden in the picture.">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43184f"/><stop offset="1" stop-color="#c65f73"/></linearGradient>
+<linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a1c4d"/><stop offset="1" stop-color="#2d0f35"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0h900v430H0z"/>
+<g fill="#ffe9d2"><circle cx="265" cy="45" r="1.8"/><circle cx="330" cy="105" r="1.4"/><circle cx="410" cy="38" r="2"/><circle cx="480" cy="90" r="1.5"/><circle cx="690" cy="35" r="1.8"/><circle cx="120" cy="70" r="1.6"/><circle cx="800" cy="110" r="1.6"/><circle cx="60" cy="30" r="1.5"/></g>
+<circle cx="590" cy="100" r="62" fill="#ffe9d2"/><circle cx="572" cy="84" r="10" fill="#f3d3bb"/><circle cx="612" cy="122" r="14" fill="#f3d3bb"/>
+<path fill="#a94c6c" d="M0 270C90 200 170 190 250 240S420 170 520 215 700 150 900 235V430H0z"/>
+<path fill="#7d355f" d="M0 310C120 240 210 290 330 270S560 250 660 285 810 250 900 280V430H0z"/>
+<g fill="#ffe9d2"><path opacity=".9" d="M300 212c-4-18 12-26 24-20 4-20 32-22 40-6 14-14 40-8 42 8 20-8 40 4 34 20-20 8-50 0-72 4-22 4-50 6-68-6z" transform="translate(-105 -22)"/><path opacity=".55" d="M90 196c0-14 18-18 28-10 8-14 32-12 38 2 14-4 26 4 24 14-26 10-70 8-90-6z" transform="translate(-10 -22)"/></g>
+<!-- viaduct -->
+<path fill="url(#v)" fill-rule="evenodd" d="M0 268h900v162H0z M20 430V340a43 43 0 0 1 86 0v90z M130 430V340a43 43 0 0 1 86 0v90z M240 430V340a43 43 0 0 1 86 0v90z M350 430V340a43 43 0 0 1 86 0v90z M460 430V340a43 43 0 0 1 86 0v90z M570 430V340a43 43 0 0 1 86 0v90z M680 430V340a43 43 0 0 1 86 0v90z M790 430V340a43 43 0 0 1 86 0v90z"/>
+<path fill="#e58b85" d="M0 266h900v4H0z"/>
+<!-- train heading right -->
+<g transform="translate(0 -2)">
+<g fill="#8c1f3a"><path d="M-10 212h122v44H-10zM120 212h122v44H120zM250 212h122v44H250z"/><path d="M382 226h48v30h-48z"/><path d="M438 200h46v56h-46z"/><path d="M484 218h92q10 0 10 12v16h-102z"/></g>
+<path fill="#5f1229" d="M-10 206h122v8H-10zM120 206h122v8H120zM250 206h122v8H250zM432 194h58v8h-58zM484 244h112v12H484zM112 246h8v5h-8zM242 246h8v5h-8zM372 246h10v5h-10zM430 246h8v5h-8z"/>
+<g fill="#ffd98f"><path d="M2 222h20v16H2zM30 222h20v16H30zM58 222h20v16H58zM86 222h18v16H86zM130 222h20v16h-20zM158 222h20v16h-20zM186 222h20v16h-20zM214 222h20v16h-20zM260 222h20v16h-20zM288 222h20v16h-20zM316 222h20v16h-20zM344 222h20v16h-20zM446 208h26v18h-26z"/></g>
+<path fill="#240a2d" d="M554 196h16l4 22h-24zM550 190h24v7h-24zM514 208q9-12 18 0v10h-18zM384 220q22-12 44 0v8h-44z"/>
+<g fill="#240a2d"><circle cx="12" cy="260" r="7"/><circle cx="90" cy="260" r="7"/><circle cx="142" cy="260" r="7"/><circle cx="220" cy="260" r="7"/><circle cx="272" cy="260" r="7"/><circle cx="350" cy="260" r="7"/><circle cx="394" cy="260" r="7"/><circle cx="419" cy="260" r="7"/><circle cx="458" cy="256" r="11"/><circle cx="486" cy="256" r="11"/><circle cx="514" cy="256" r="11"/><circle cx="554" cy="260" r="7"/><circle cx="574" cy="260" r="7"/></g>
+<path fill="#ffe9d2" d="M586 226h7v10h-7z"/><path fill="#ffd98f" opacity=".35" d="M593 228l150-14v44z"/></g>
+<!-- owl -->
+<g class="find" data-n="owl" tabindex="0" role="button" aria-label="Something near the moon"><circle cx="612" cy="82" r="34" fill="transparent"/><circle class="halo" cx="612" cy="82" r="32" fill="none" stroke="#0a7a55" stroke-width="4"/><path fill="#43184f" d="M612 78c-10-14-24-16-34-8 10 0 14 6 18 14 4 6 10 8 16 8s12-2 16-8c4-8 8-14 18-14-10-8-24-6-34 8z"/><circle cx="612" cy="80" r="7" fill="#43184f"/><path fill="#43184f" d="M605 76l1-7 5 4zM619 76l-1-7-5 4z"/><path fill="#ffe9d2" d="M607 92h10v7h-10z"/></g>
+<!-- rat -->
+<g class="find" data-n="rat" tabindex="0" role="button" aria-label="Something on the parapet"><circle cx="662" cy="256" r="32" fill="transparent"/><circle class="halo" cx="662" cy="256" r="30" fill="none" stroke="#7fe3ba" stroke-width="4"/><path fill="#240a2d" d="M648 266c0-12 10-16 20-14 8 1 13 7 18 11l-3 3z"/><circle cx="672" cy="251" r="4" fill="#240a2d"/><path fill="none" stroke="#240a2d" stroke-width="2" d="M650 264c-10 2-10-8-20-3"/><circle cx="678" cy="258" r="1.2" fill="#ffd98f"/></g>
+<!-- cat in an arch -->
+<g class="find" data-n="cat" tabindex="0" role="button" aria-label="Something under an arch"><circle cx="393" cy="392" r="36" fill="transparent"/><circle class="halo" cx="393" cy="392" r="34" fill="none" stroke="#7fe3ba" stroke-width="4"/><path fill="#240a2d" d="M378 420c-2-18 4-28 8-32-4-6-4-14-2-20l6 5h7l6-5c2 6 2 14-2 20 6 6 10 16 8 32z"/><path fill="none" stroke="#240a2d" stroke-width="5" stroke-linecap="round" d="M406 417c14 2 16-10 10-18"/><circle cx="390" cy="379" r="1.6" fill="#ffd98f"/><circle cx="398" cy="379" r="1.6" fill="#ffd98f"/></g>
+<path fill="#240a2d" d="M0 418q220-14 450 0t450-4v16H0z"/>
+</svg>
+<div class="top"><div class="w"><h1>Potter spotter's guide</h1>
+<p>The easy-to-miss details in every episode so far, in the order you'll meet them. Contains spoilers for all seven books.</p>
+<p id="pic" aria-live="polite">Warm up first: tap the three animals hidden in the picture.</p></div></div>
+</header>
+
+<style>
+#bar{position:sticky;top:0;z-index:5;background:var(--deep);border-block:1px solid var(--line)}
+#bar .w{padding-block:10px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:1 0 108px;min-height:48px;border:0;border-radius:8px;background:var(--bg);line-height:1.15;padding:6px 4px;font-weight:700}
+.tabs small{display:block;font-size:14px;font-weight:500;color:var(--pale)}
+.tabs [aria-pressed=true]{background:var(--paper);color:var(--ink)}.tabs [aria-pressed=true] small{color:var(--soft)}
+#ctl{padding-block:26px 4px}
+#ctl h2{font-size:clamp(28px,5vw,40px)}#ctl p{margin:8px 0 16px;color:var(--pale);max-width:64ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:4px 15px;border:1px solid #a27bab;border-radius:22px;background:none;font-weight:500}
+.chips [aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#10261d;font-weight:700}
+</style>
+<nav id="bar" aria-label="Episodes"><div class="w tabs" id="tabs"></div></nav>
+<main class="w">
+<section id="ctl"><h2 id="et"></h2><p id="ed"></p>
+<div class="chips" id="chips"></div></section>
+<style>
+#line{padding-block:22px 40px}
+.sc{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:14px}
+.rail{position:relative;background:repeating-linear-gradient(#a27bab 0 5px,transparent 5px 20px);background-position:0 8px}
+.rail::before{content:"";position:absolute;inset:0 7px;border-inline:3px solid #d9b9de}
+.rail i{position:absolute;top:2px;left:3px;width:28px;height:28px;border-radius:50%;background:var(--mint);border:6px solid var(--deep)}
+.sc>div:last-child{padding-bottom:34px}
+.sc h3{font-size:26px;padding-top:2px}.sc .when{margin:4px 0 14px;color:var(--pale);font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+article{background:var(--paper);color:var(--ink);border-radius:10px;padding:16px 16px 10px;display:flex;flex-direction:column}
+article h4{font:800 20px/1.2 "Alegreya Sans",sans-serif;margin:0 0 6px}
+article p{margin:0 0 10px}
+.mean{border-top:1px dashed #b9a1a8;padding-top:10px}
+.rev{min-height:44px;border:1.5px dashed var(--ink);background:none;border-radius:8px;margin:0 0 10px;font-weight:700;width:100%}
+.meta{font-size:15px;color:var(--soft);margin-top:auto!important}.meta a{color:var(--green);font-weight:700;display:inline-block;padding-block:6px}
+.got{display:flex;align-items:center;gap:10px;min-height:46px;border-top:1px solid #dccbb8;font-weight:700;cursor:pointer}
+.got input{appearance:none;width:26px;height:26px;margin:0;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;flex:none}
+.got input:checked{background:var(--green);border-color:var(--green)}
+.got input:checked::after{content:"";width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+article:has(input:checked){background:#d9efdc}
+.none{padding:20px;border:1px dashed #a27bab;border-radius:10px}
+footer{background:var(--deep);padding-block:26px 40px}footer h2{font-size:26px}footer p{max-width:70ch;color:var(--pale)}
+#reset{min-height:44px;padding:4px 16px;border-radius:22px;border:1px solid #a27bab;background:none}
+</style>
+<section id="line" aria-live="off"></section>
+</main>
+<footer><div class="w"><h2>How this was put together</h2>
+<p>Last updated 28 December 2026. Compiled from HBO production notes, the official Harry Potter site's recaps, director Mark Mylod's comments to TIME, and fan and press guides. Nobody has published reliable timestamps yet, so details are placed by scene. Order within a scene is approximate.</p>
+<p>"Makers' word" means the detail was reported from the production, its director or the official site. "In the book" means it matches the novels. "Fan reading" means viewers or press spotted it and the link is an interpretation.</p>
+<p>Unofficial fan guide. Your ticks are saved in this browser only.</p>
+<button id="reset">Clear my ticks</button></div></footer>
+
+<script>{
+const S={o:['Official recap, episode 1','https://www.harrypotter.com/features/the-boy-who-lived-hbo-harry-potter-and-the-philosophers-stone-episode-one-recap'],
+p:['Official recap, episode 2','https://www.harrypotter.com/features/the-sorting-hat-hbo-harry-potter-and-the-philosophers-stone-episode-two-recap'],
+n:['Production notes via tbreak','https://tbreak.com/harry-potter-series-easter-eggs-hbo-production-notes/'],
+t:['Totally the Bomb','https://totallythebomb.com/harry-potter-episodes-1-2-easter-eggs/'],
+w:['Wizarding Press','https://wizardingpress.com/harry-potter-hbo-episodes-1-2-details-you-missed/'],
+f:['Fan Zone, episode 1','https://www.harrypotterfanzone.com/tv-show/season-1/episode-1/'],
+g:['Fan Zone, episode 2','https://www.harrypotterfanzone.com/tv-show/season-1/episode-2/'],
+y:['Yahoo, episode 1','https://www.yahoo.com/entertainment/tv/articles/harry-potter-philosophers-stone-7-171738418.html'],
+z:['Yahoo, episode 2','https://www.yahoo.com/entertainment/tv/articles/harry-potter-philosophers-stone-6-200058190.html'],
+s:['Soap Central','https://www.soapcentral.com/shows/hbo-s-harry-potter-premiere-connects-godric-s-hollow-ron-s-pet-rat-clever-easter-egg'],
+u:['UNILAD','https://www.unilad.com/film-and-tv/harry-potter-fans-being-told-to-look-out-for-in-first-two-episodes-174071-20261227'],
+r:['ScreenRant','https://screenrant.com/hbo-harry-potter-season-1-episode-2-ginny-harry-relationship-tease-mark-mylod/'],
+m:['PrimeTimer','https://www.primetimer.com/features/harry-potter-director-reveals-a-major-prisoner-of-azkaban-twist-along-with-2-other-hidden-details']};
+const C={M:"Makers' word",B:'In the book',F:'Fan reading'};
+// To add an episode: insert a {k:'ep3',tab:'Episode 3',...} block before the 'any' block. Never change existing ids, they hold people's saved ticks.
+// item: id, title, look for, meaning, kind (clue|book|craft), confidence, source
+const E=[
+{k:'ep1',tab:'Episode 1',t:'The Boy Who Lived',d:'62 minutes. From Halloween 1981 to the wall behind the Leaky Cauldron.',s:[
+['Before it begins','The HBO logo',[
+['snitch','The logo is a Snitch','Watch the "O" in HBO as the logo appears. It turns into a Golden Snitch.','The ball Harry will chase as Seeker, and the one that carries a secret in Deathly Hallows.','clue','F','y']]],
+['All through the episode','Harry at home with the Dursleys',[
+['shirt','A birthday on a T-shirt','Harry\'s hand-me-down "Ace-Sport" shirt has 26 on the front and 697 on the back. There is a 7 on the sleeve too.','Read it as 26/6/97: 26 June 1997, the day Philosopher\'s Stone was published. The 7 is for his future Quidditch position, Seeker.','craft','M','n'],
+['specs','Jumble-sale glasses','Look closely at Harry\'s tortoiseshell frames.','They copy 1950s NHS glasses. The costume team imagined Petunia picking them up at a jumble sale instead of taking him to an optician.','craft','M','n'],
+['dream','Green light in his dreams','Harry\'s nightmares flash green.','It is the Killing Curse he survived, and an early sign of the mental link with Voldemort that takes over Order of the Phoenix.','clue','F','y']]],
+['Godric\'s Hollow','The opening scene, Halloween 1981',[
+['costume','"Nice costume"','Listen to the first line spoken in the series, said to the hooded figure in the street.','It comes from Voldemort\'s memory of that night in Deathly Hallows. The show opens book one with a scene from book seven.','book','M','t'],
+['hood','A face you never see','The figure\'s arms and fingers look unnaturally long, and his face stays hidden.','That is Ashley Bagley wearing prosthetics. The makers say they had not yet cast the Voldemort of later seasons.','craft','M','f'],
+['theme','A theme you already know','Listen under the cold open for a short burst of Hedwig\'s Theme.','John Williams\' film melody uses its less familiar second section here. It slips back in when Harry gets his letter, and again when he finally opens it.','craft','F','f']]],
+['Vernon\'s strange Tuesday','Privet Drive, the next morning',[
+['map','The cat reading a map','Don\'t look away from the tabby near Privet Drive. Owls are also flying about in daylight.','Professor McGonagall in Animagus form, keeping watch as she does in chapter one.','book','B','o'],
+['jim','Jim McGuffin\'s forecast','Listen to the name of the TV weatherman.','He is the forecaster from chapter one, a name most people have forgotten. Vernon also wonders if his nephew is called Howard, just as in the book.','book','B','f'],
+['cloak','The hug from a stranger','A small man in a violet cloak throws his arms around Vernon.','He is celebrating Voldemort\'s fall. Vernon has just been hugged by a wizard and has no idea.','book','B','o']]],
+['Harry on the doorstep','Dumbledore and McGonagall, that night',[
+['blouse','Maggie Smith\'s fabric','Look at McGonagall\'s blouse in her first scene.','It uses the same fabric Maggie Smith wore in the first film. Her glasses are coloured and textured like a tabby cat.','craft','M','n'],
+['tube','Dumbledore\'s odd scar','He offers McGonagall a sherbet lemon, then mentions a scar.','In the book, he has a scar above his left knee that is a perfect map of the London Underground.','book','B','o']]],
+['Roof and haircut','Ten years later',[
+['hair','Hair that grows back overnight','Petunia hacks Harry\'s hair off. Check it again the next morning.','Untrained magic, straight from chapter two and left out of the 2001 film. So is his unexplained trip to the school roof.','book','B','y'],
+['eyes','Petunia looks into his eyes','During the haircut, her hostility drops for a second.','He has his mother\'s eyes. For a moment, she is looking at her sister.','clue','F','y']]],
+['The zoo','Dudley\'s day out',[
+['piers','Dudley\'s friend is a book character','Watch the fair-haired boy beside Dudley. His name is never spoken.','He is Piers Polkiss, cut from the 2001 film.','book','F','w'],
+['snake','The chat with the snake','Notice who reacts when Harry talks to it.','It plays as a funny accident, but it is Parseltongue. In Chamber of Secrets it turns the school against him.','clue','F','y']]],
+['The phone box','Harry looks for family',[
+['book','The last Potter in the book','Freeze on the phone book. Harry has crossed out every Potter he has rung.','One is left: "Potter Y, Croxton Road". The scene itself was invented for the series.','craft','F','t']]],
+['Hermione\'s house','McGonagall comes to visit',[
+['otter','Otters everywhere','There are otter pictures on the wall by her desk. The paper nameplate on her door has otters round her name too.','An otter is the form her Patronus takes, years before she learns the spell.','clue','M','o'],
+['women','Her wall of heroines','Look for handmade posters of Florence Nightingale, Marie Curie and Emmeline Pankhurst.','A nurse, a scientist and a suffragette. That is Hermione, summed up in three posters. She is writing to her MP as well.','clue','F','w'],
+['visit','Why a teacher calls round','McGonagall explains everything to the parents in person.','Muggle-born families get a visit. Young Snape tells Lily exactly this in Deathly Hallows.','book','M','o']]],
+['The Burrow','Ron gets the last of the post',[
+['gnome','Gnomes in the garden','Look at the grass in front of the house.','They are the pests that Harry and the Weasleys fling over the hedge in Chamber of Secrets.','clue','M','o'],
+['sponge','The self-scouring sponge','Check the sink, then the tree growing up through the middle of the house.','The Burrow doesn\'t appear until book two, so this is an early peek. Percy is getting his prefect badge in the same scene.','book','M','o']]],
+['The letters','Privet Drive, then on the run',[
+['addr','The address keeps changing','Read each envelope as it turns up.','It goes from the cupboard under the stairs, to the smallest bedroom, to the floor of the Hut-on-the-Rock. Somebody always knows where he sleeps.','book','B','w'],
+['seal','Purple wax, green ink','Look at the seal and the handwriting.','Purple wax and emerald ink, both as the book describes.','book','M','o'],
+['real','Those letters are real','The flood of envelopes in the house.','About 3,000 physical letters were used, according to Petunia actor Bel Powley.','craft','M','t'],
+['whelk','Marge\'s funny whelk','Listen for Vernon mentioning Aunt Marge\'s seaside illness.','It is one of the rare lines shared by the book, the film and the series.','book','B','f']]],
+['Hagrid\'s flashback','He tells Harry how he found him',[
+['rat','The rat','As Hagrid nears the smoking cottage, watch the ground. A small rat scoots out of frame to the left.','Peter Pettigrew, the friend who betrayed the Potters, escaping. Mylod told TIME that book fans can work out who it is.','clue','M','m'],
+['stag','A stag and a doe on the walls','The spinning light by baby Harry\'s cot throws animal shapes round the nursery.','The stag is James and the doe is Lily. Harry\'s own Patronus will be a stag, and the doe gives away Snape\'s secret in book seven.','clue','M','o'],
+['roof','The same pair on the roof','Look beside the chimney of the burning cottage.','A second stag and doe, easy to lose in the smoke.','clue','F','w']]],
+['To London with Hagrid','Boat, train and Underground',[
+['knit','The canary yellow knitting','See what Hagrid is making on the train.','The book says it looks like a circus tent in canary yellow.','book','B','o'],
+['niff','"The size of a Niffler"','Listen to how Hagrid describes baby Harry.','Nifflers are treasure-hunting creatures from Goblet of Fire and Fantastic Beasts.','clue','M','o'],
+['ads','Adverts on the platform','Read the posters at Charing Cross.','Starlight Express, Game Boy, Timotei and Lynx, all chosen for the early 1990s. It was filmed on a disused platform and escalator.','craft','M','n']]],
+['The Leaky Cauldron','The final scene',[
+['pub','The people shaking his hand','Listen for names among the regulars.','Dedalus Diggle and Doris Crockford both greet Harry here in the book.','book','B','o']]]
+]},
+{k:'ep2',tab:'Episode 2',t:'The Sorting Hat',d:'63 minutes. From Diagon Alley to the first night in Gryffindor Tower.',s:[
+['Meeting Quirrell','Diagon Alley',[
+['turb1','A bare head','Look at Professor Quirrell when he first meets Harry. He has no turban.','He only starts wearing it after the failed Gringotts robbery, once he has someone to hide. The book explains it in chapter 17.','clue','M','p']]],
+['Gringotts','Harry\'s first vault visit',[
+['door','A warning in many languages','Look at the front door. The famous warning to thieves is repeated in English, Greek, Latin, French and more.','A plaque above gives the bank\'s founding year, 1474. After that long, it has met thieves from everywhere.','craft','M','t'],
+['sphinx','Sphinxes on the lamps','Check the lamp bases along the counters.','The official site calls them a nod to the vault guards that replace the dragons after events in Deathly Hallows.','clue','M','p'],
+['bisc','Mouldy dog biscuits','Watch Hagrid empty his pockets at the counter.','He scatters them over the goblin\'s book of numbers, exactly as in the novel.','book','M','p'],
+['strata','London, layer by layer','Look out of the cart on the way down.','You pass the Northern Line, dragon fire, a ravine and Roman tunnels, where the Potter vault sits.','craft','M','p'],
+['music','Gig posters outside','Look at the walls near the bank for Dolly Parton and Prince.','The makers liked the idea that some Muggle stars were secretly magical. There is a Bowie bust in the library too.','craft','M','t']]],
+['Madam Malkin\'s','Robe fitting',[
+['malk','The boy on the next stool','Draco chats to Harry without knowing who he is.','This is where they meet in the book. The films moved it to Hogwarts.','book','B','z']]],
+['Ollivanders','The wand chooses',[
+['snap','Hagrid\'s snapped wand','Listen when Ollivander asks about Hagrid\'s old oak wand.','It was broken when he was expelled. Chamber of Secrets reveals that Tom Riddle framed him.','clue','B','z'],
+['boxes','15,000 boxes','Look at the walls behind the counter.','There are more than 15,000 wand boxes. The prop master foraged in local woods for the wands\' knobbly shapes.','craft','M','n']]],
+['Burger with Hagrid','After the shopping',[
+['diri','"Deader than a Diricawl"','Listen to Hagrid\'s answer when Harry asks if Voldemort is dead.','A Diricawl is what wizards call the dodo. In Fantastic Beasts, it never died out, it just learned to vanish. So was Hagrid\'s answer really a yes?','clue','F','g']]],
+['Dumbledore investigates','Back at the bank',[
+['fork','The tuning fork','Watch the tool he uses on Vault 713, and listen to his question: "Who are you?"','The book barely mentions the break-in. Here it is a mystery thread planned to run through all eight episodes.','clue','M','p']]],
+['Hedwig gets her name','Privet Drive, before term',[
+['hed','A name from a textbook','See which book Harry is reading when he picks it.','A History of Magic, as in the novel. She is a scruffy baby owl here, where the book gives him a grown one.','book','B','u']]],
+['King\'s Cross','1 September',[
+['bar','Potters Bar on the board','Read the departures. It is listed for the 11:25, and you can hear it announced too.','It is a real town just north of London, and a very good place to hide a pun.','craft','F','w'],
+['ginny','Ginny stops and looks','She is the first Weasley Harry notices, and she looks back.','They will end up married. Mylod did not want her to seem simply starstruck by his fame.','clue','M','r'],
+['nose','Dirt on Ron\'s nose','Fred and George send him at the wrong wall.','It gives a cause to the smudge Hermione points out on the train.','book','F','u'],
+['cats','Cats underfoot','Look down as Harry reaches the platform.','The book describes cats of every colour winding between people\'s legs.','book','B','w']]],
+['Hogwarts Express','Heading north',[
+['refl','Ginny in the glass','Watch the train window as Harry looks out. Her reflection hangs over him, half see-through.','Mylod calls it "a little portent" of something that will become solid later.','clue','M','r'],
+['toe','Scabbers\' missing toe','Look at the rat\'s feet when Ron introduces him.','The only piece of Pettigrew they ever "found" was a finger. This is the rat from Godric\'s Hollow.','clue','M','t'],
+['bite','Scabbers bites','Watch what happens when Draco\'s gang starts trouble.','The rat attacks, in a moment the first film cut. In the book it is Goyle who gets bitten. Guides disagree on who it is here, so look closely.','book','B','z'],
+['two','"Two of everything"','Listen to Harry\'s order from the trolley.','A gentle twist on the film\'s "take the lot". Neither line is in the book.','craft','F','g']]],
+['First sight of the castle','Arriving at Hogwarts',[
+['ruin','The ruin that isn\'t','At first the castle is a crumbling wreck. Then it changes.','That is what Muggles see. Hermione explains the enchantment, which comes from Goblet of Fire.','book','B','g'],
+['doors','Four animals on the doors','Look behind McGonagall outside the Great Hall.','One for each house, before anyone has explained the houses.','craft','F','w']]],
+['The Sorting','The Great Hall',[
+['wig','The blue wig','Watch the flashes in Harry\'s mind under the Hat.','One is the time he turned his teacher\'s wig blue, a throwaway line in the book.','book','M','p'],
+['patil','The twins are split up','Listen for the two Patils.','Parvati goes to Gryffindor and Padma to Ravenclaw, as in the books. The films put both in Gryffindor.','book','B','z'],
+['reb','Hermione\'s rebellious streak','See her face when the Hat says it.','In Order of the Phoenix, she says it seriously considered Ravenclaw. Now we see what tipped it.','clue','M','p'],
+['castles','Four tiny castles','Look above the house sconces on the walls.','Each is based on a historic building from a founder\'s home region, using clues in the Hat\'s song from Goblet of Fire.','craft','M','n'],
+['hat','The shape of the Hat','Notice how tall it is, and the symbols on its band.','It echoes the "sugar loaf" hats of the early 1600s, linked with women accused of witchcraft.','craft','M','n']]],
+['The feast','Start of term',[
+['cream','The cat that got the cream','Listen to Dumbledore teasing McGonagall.','A sly joke about her turning into a cat.','clue','F','w'],
+['nit','Four strange words','Dumbledore\'s speech: "Nitwit! Blubber! Oddment! Tweak!"','A favourite from the book that was filmed for the 2001 movie, then cut.','book','B','u'],
+['cough','The cough','Harry\'s scar burns while Snape is staring at him. Now watch Quirrell, who coughs and turns his head away.','The back of the turban is now facing Harry, and Voldemort is under it. Snape is the red herring.','clue','F','s']]]
+]},
+{k:'any',tab:'Bonus hunt',t:'Keep looking',d:'These are in the series, but the sources don\'t firmly tie them to a scene. Try the Hogwarts scenes in episode 2, then watch for them in later episodes.',s:[
+['The library','More than 45,000 books',[
+['bowie','A bust of David Bowie','Scan the statues.','A joke that some Muggle icons were wizards all along. Joan of Arc is represented as well.','craft','M','n'],
+['beedle','Three Brothers on the ceiling','Look up at the painted arches.','They show The Tales of Beedle the Bard, including The Tale of the Three Brothers. That is the origin of the Deathly Hallows.','clue','M','n']]],
+['Entrance Hall and common room','Names on the walls',[
+['molly','"Molly Prewett"','Read the names scratched into the common room walls.','Ron\'s mum, under her maiden name.','clue','M','n'],
+['plaque','The memorial plaque','Read the names of those lost in the first war.','James and Lily Potter are there, with Fabian and Gideon Prewett. They were Molly\'s brothers, so Ron\'s uncles.','clue','M','n']]],
+['Corridors','Look up, and look at the paintings',[
+['table','Furniture on the ceiling','Check above you in the Charms corridor.','A table and chairs are stuck up there from a Halloween prank that nobody ever fixed.','craft','M','n'],
+['fawley','The carol singers','Look for a family singing in a portrait.','They are producer David Heyman, who also made the films, and his own family, playing the Fawleys.','craft','M','n'],
+['hog','The woman with a baby warthog','Search the portrait corridor.','That is showrunner Francesca Gardiner.','craft','M','n']]],
+['Costumes and creatures','Close-up details',[
+['tartan','A Hogwarts tartan','Look at pinafores and coat linings.','It was woven in Scotland using the colours of all four houses.','craft','M','n'],
+['fur','Scabbers, hair by hair','Look closely at the rat\'s coat.','The animatronic has over 25,000 hairs, each one punched in individually.','craft','M','n'],
+['wand','How curses begin','Watch where the wand starts.','Curses begin with the wand behind the body. The choreographer built 106 movements for the season.','craft','M','n']]],
+['Harry and Dudley','At home',[
+['truce','A brief truce','Look for a small moment of understanding between the cousins.','Mylod says it points to where their relationship ends up.','clue','M','m']]]
+]}];
+const K={all:'Everything',clue:'Future clues',book:'Book details',craft:'Behind the scenes',left:'Not spotted yet'};
+const $=i=>document.getElementById(i),KEY='potter-spotter-v1';
+let st={ep:'ep1',f:'all',hunt:false,got:{}};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const h=location.hash.slice(1);if(E.some(e=>e.k===h))st.ep=h;
+if(!E.some(e=>e.k===st.ep))st.ep='ep1';
+const open=new Set();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const items=e=>e.s.flatMap(x=>x[2]);
+function tabs(){$('tabs').innerHTML=E.map(e=>{const a=items(e);return `<button data-ep="${e.k}" aria-pressed="${e.k===st.ep}">${e.tab}<small>${a.filter(i=>st.got[i[0]]).length} of ${a.length} spotted</small></button>`}).join('')}
+function chips(){$('chips').innerHTML=Object.entries(K).map(([k,v])=>`<button data-f="${k}" aria-pressed="${k===st.f}">${v}</button>`).join('')+`<button data-hunt aria-pressed="${st.hunt}">Hunt mode: ${st.hunt?'answers hidden':'off'}</button>`}
+function card(i){const[id,t,l,m,k,c,s]=i,hide=st.hunt&&!open.has(id)&&!st.got[id];
+return `<article data-id="${id}"><h4>${hide?'Can you work it out?':t}</h4><p>${l}</p>${hide?`<button class="rev" data-rev="${id}">Reveal the reference</button>`:`<p class="mean">${m}</p>`}<p class="meta">${K[k].replace(/s$/,k==='craft'?'s':'')}. ${C[c]}. <a href="${S[s][1]}">${S[s][0]}</a></p><label class="got"><input type="checkbox" id="c-${id}" ${st.got[id]?'checked':''}>Spotted it</label></article>`}
+function line(){const e=E.find(e=>e.k===st.ep);$('et').textContent=e.t;$('ed').textContent=e.d;
+$('line').innerHTML=e.s.map(([n,w,a])=>{const v=a.filter(i=>st.f==='all'||(st.f==='left'?!st.got[i[0]]:i[4]===st.f));return v.length?`<section class="sc"><div class="rail"><i></i></div><div><h3>${n}</h3><p class="when">${w}</p><div class="cards">${v.map(card).join('')}</div></div></section>`:''}).join('')||`<p class="none">${st.f==='left'?'You have spotted everything here. Outstanding.':'Nothing of this kind here. Try another filter.'}</p>`}
+const all=()=>{tabs();chips();line();const b=document.querySelector('.tabs [aria-pressed=true]');$('tabs').scrollLeft=b.offsetLeft-$('tabs').offsetLeft-60};all();
+$('tabs').onclick=e=>{const b=e.target.closest('[data-ep]');if(!b)return;st.ep=b.dataset.ep;save();all();history.replaceState(null,'','#'+st.ep);$('ctl').scrollIntoView();document.querySelector(`[data-ep=${st.ep}]`).focus({preventScroll:true})};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;const hunt='hunt'in b.dataset;if(hunt){st.hunt=!st.hunt;open.clear()}else st.f=b.dataset.f;save();chips();line();document.querySelector(hunt?'[data-hunt]':`[data-f=${st.f}]`).focus({preventScroll:true})};
+$('line').onclick=e=>{const b=e.target.closest('[data-rev]');if(!b)return;const id=b.dataset.rev;open.add(id);redraw(id)};
+function redraw(id){const i=E.flatMap(items).find(i=>i[0]===id);document.querySelector(`article[data-id=${id}]`).outerHTML=card(i);$('c-'+id).focus({preventScroll:true})}
+$('line').onchange=e=>{const id=e.target.id.slice(2);if(e.target.checked)st.got[id]=1;else delete st.got[id];save();tabs();if(st.hunt)redraw(id)};
+$('reset').onclick=e=>{const b=e.target;if(b.dataset.sure){st.got={};open.clear();save();all();delete b.dataset.sure;b.textContent='Ticks cleared'}else{b.dataset.sure=1;b.textContent='Tap again to clear everything'}};
+addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(E.some(e=>e.k===k)&&k!==st.ep){st.ep=k;save();all()}});
+const F=new Set(),W={rat:'The rat. You\'ll want to remember him.',owl:'The owl. No letter for you, sorry.',cat:'The cat. She may be reading a map.'};
+const hit=g=>{g.classList.add('got');F.add(g.dataset.n);g.setAttribute('aria-label','Found: '+g.dataset.n);$('pic').textContent=F.size===3?'All three found. You\'re ready for episode 1.':W[g.dataset.n]+` ${F.size} of 3 found.`};
+document.querySelectorAll('.find').forEach(g=>{g.onclick=()=>hit(g);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();hit(g)}}});
+}</script>
+</body></html>
